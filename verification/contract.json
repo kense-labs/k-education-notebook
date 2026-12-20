@@ -1,0 +1,8 @@
+{
+  "scope": "交互式教学笔记文档校验器，验证单元类型 (1=Markdown/2=Code)、代码单元执行序号单调递增及编译错误拦截。",
+  "domain": "单元类型、执行序号与代码编译状态共 16 组笔记读取验证。",
+  "mutant": [
+    "            if exec_nums[i] <= last_exec {",
+    "            if exec_nums[i] < last_exec {"
+  ]
+}
