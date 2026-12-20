@@ -1,6 +1,6 @@
 # k-education-notebook
 
-K1963 · 交互笔记文档 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1963 · 交互笔记文档 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 交互式教学笔记文档校验器，验证单元类型 (1=Markdown/2=Code)、代码单元执行序号单调递增及编译错误拦截。
 
@@ -11,7 +11,7 @@ K1963 · 交互笔记文档 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import education_notebook;`：
 
 ```sh
-k add kense-labs/k-education-notebook --version "^0.1.0"
+k add kense-labs/k-education-notebook --version "^0.1.1"
 k lock
 k audit
 ```
