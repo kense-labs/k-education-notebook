@@ -1,7 +1,7 @@
 namespace education_notebook;
 
 import std;
-import .internal.core;
+import .internal.education_notebook_core;
 
 struct NotebookSummary {
     ok:             bool = false,
@@ -26,7 +26,7 @@ fn read_notebook(kinds: const i64[:], exec_nums: const i64[:], compiled: const b
     var code:      i64 = 0;
     var last_exec: i64 = 0;
     for i in 0..n {
-        if !core::valid_cell_kind(kinds[i]) {
+        if !education_notebook_core::valid_cell_kind(kinds[i]) {
             return NotebookSummary { ok: false, rc: 2, .. };
         }
         if kinds[i] == 1 {

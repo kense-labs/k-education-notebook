@@ -1,4 +1,4 @@
-namespace core;
+namespace education_notebook_core;
 
 import std;
 
