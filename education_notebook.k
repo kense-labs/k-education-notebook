@@ -10,7 +10,7 @@ struct NotebookSummary {
     code_cells:     i64  = 0,
 }
 
-fn notebook_diagnostic(rc: i64) -> const u8[:] {
+inline fn notebook_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_notebook_cells"; }
     if rc == 2 { return "invalid_cell_kind"; }
@@ -18,7 +18,7 @@ fn notebook_diagnostic(rc: i64) -> const u8[:] {
     return "non_monotonic_execution_count";
 }
 
-fn read_notebook(kinds: const i64[:], exec_nums: const i64[:], compiled: const bool[:], n: i64) -> NotebookSummary {
+inline fn read_notebook(kinds: const i64[:], exec_nums: const i64[:], compiled: const bool[:], n: i64) -> NotebookSummary {
     if n <= 0 || n > 16 || n > kinds.len || n > exec_nums.len || n > compiled.len {
         return NotebookSummary { ok: false, rc: 1, .. };
     }
